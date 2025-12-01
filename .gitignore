@@ -1,0 +1,18 @@
+# Secrets - never sync
+.aws/
+.ssh/
+.claude/
+*.pem
+*.key
+*credentials*
+*secret*
+*.env
+
+# Tmux plugins (installed via tpm)
+tmux/.config/tmux/plugins/
+
+# Cache and generated files
+*.swp
+*.swo
+*~
+.DS_Store

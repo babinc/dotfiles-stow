@@ -1,0 +1,135 @@
+/**
+ * Rofi Configuration - Nord Theme
+ */
+
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    icon-theme: "Papirus";
+    display-drun: "";
+    display-run: "";
+    display-window: "";
+    drun-display-format: "{name}";
+    drun-match-fields: "name,generic,exec,categories";
+    drun-show-actions: false;
+    show-hidden: false;
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+* {
+    /* Nord Theme Colors */
+    nord0:  #2E3440;
+    nord1:  #3B4252;
+    nord2:  #434C5E;
+    nord3:  #4C566A;
+    nord4:  #D8DEE9;
+    nord5:  #E5E9F0;
+    nord6:  #ECEFF4;
+    nord7:  #8FBCBB;
+    nord8:  #88C0D0;
+    nord9:  #81A1C1;
+    nord10: #5E81AC;
+    nord11: #BF616A;
+    nord12: #D08770;
+    nord13: #EBCB8B;
+    nord14: #A3BE8C;
+    nord15: #B48EAD;
+
+    background-color: transparent;
+    text-color: @nord6;
+
+    bg: @nord0;
+    bg-alt: @nord1;
+    fg: @nord6;
+    fg-alt: @nord4;
+
+    border: @nord9;
+    selected: @nord9;
+}
+
+window {
+    transparency: "real";
+    background-color: @bg;
+    border: 2px;
+    border-color: @border;
+    border-radius: 8px;
+    width: 600px;
+    padding: 15px;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [inputbar, listview];
+    spacing: 15px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    text-color: @fg;
+    border: 0px;
+    border-radius: 6px;
+    padding: 12px;
+    children: [prompt, entry];
+}
+
+prompt {
+    background-color: transparent;
+    text-color: @selected;
+    font: "JetBrainsMono Nerd Font Bold 12";
+    padding: 0px 10px 0px 0px;
+}
+
+entry {
+    background-color: transparent;
+    text-color: @fg;
+    placeholder-color: @fg-alt;
+    placeholder: "Search...";
+}
+
+listview {
+    background-color: transparent;
+    columns: 1;
+    lines: 8;
+    spacing: 5px;
+    cycle: true;
+    dynamic: true;
+    layout: vertical;
+}
+
+element {
+    background-color: transparent;
+    text-color: @fg-alt;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 24px;
+    margin: 0px 10px 0px 0px;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+element selected {
+    background-color: @selected;
+    text-color: @base;
+}
+
+element selected.normal {
+    background-color: @selected;
+    text-color: @base;
+}
+
+element selected.active {
+    background-color: @selected;
+    text-color: @base;
+}
+
+element-text selected {
+    text-color: @base;
+}
